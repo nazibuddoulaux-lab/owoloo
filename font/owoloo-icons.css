@@ -157,7 +157,7 @@
 .owoloo-the-alpha::before { content: "\e993"; }
 .owoloo-knight::before { content: "\e994"; }
 .owoloo-sun-invictus::before { content: "\e995"; }
-.owoloo-shield-lion::before { content: "\e98a"; }
-.owoloo-shield-helmet::before { content: "\e98b"; }
-.owoloo-shield-eagle::before { content: "\e98c"; }
-.owoloo-shield-clover::before { content: "\e98d"; }
+.owoloo-nemea::before { content: "\e98a"; }
+.owoloo-arcadia::before { content: "\e98b"; }
+.owoloo-hera::before { content: "\e98c"; }
+.owoloo-cythera::before { content: "\e98d"; }
